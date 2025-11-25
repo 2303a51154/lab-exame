@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flight Booking System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        .container {
+            max-width: 450px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        label { font-weight: bold; }
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #0275d8;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        button:hover { background: #025aa5; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Flight Booking</h2>
+
+    <form id="flightForm">
+        <label>From:</label>
+        <input type="text" id="fromCity" placeholder="Enter departure city" required>
+
+        <label>To:</label>
+        <input type="text" id="toCity" placeholder="Enter destination city" required>
+
+        <label>Departure Date:</label>
+        <input type="date" id="departDate" required>
+
+        <label>Return Date:</label>
+        <input type="date" id="returnDate">
+
+        <label>Number of Passengers:</label>
+        <input type="number" id="passengers" min="1" value="1" required>
+
+        <button type="submit">Book Flight</button>
+    </form>
+</div>
+
+<script>
+    document.getElementById("flightForm").addEventListener("submit", function(e){
+        e.preventDefault();
+        alert("Flight booked successfully!");
+    });
+</script>
+
+</body>
+</html>
